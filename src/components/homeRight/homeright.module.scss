@@ -1,0 +1,78 @@
+.govRight{
+    background: #e6e6e6;
+    padding: 8px;
+    border-radius: 4px;
+    &__btn {
+        width: 100%;
+        padding: 10px;
+        background: #24a0ed;
+        border: none;
+        font-weight: bold;
+        cursor: pointer;
+        border-radius: 4px;
+        color:#fff;
+        font-size: 16px;
+    }
+    &__loginPurpose{
+        margin: 0;     
+        padding: 10px;
+    }
+    &__govHelpMenu {
+        list-style: none;
+        margin-top: 20px;
+    }
+    &__loginPurposeItem{
+        margin: 0;
+        padding: 0;
+        list-style: none;
+    }
+    &__loginPurposeLink{
+        display: block;
+        text-decoration: none;  
+        font-size: 14px;
+        font-weight: 400;
+        padding: 5px 0;
+        color:#0056b3;
+    }
+    &__govBox {
+      background: white;  
+      padding: 25px 10px 10px 10px;  
+      h4 {
+        background: #0056b3;
+        color: white;
+        padding: 5px;
+        font-size: 14px;
+        border-radius: 3px;
+      }
+      input {
+        width: 100%;
+        padding: 6px;
+        margin: 6px 0;
+        border: 1px solid #ccc;
+      }
+      button {
+        width: 100%;
+        padding: 6px;
+        background: #003366;
+        color: white;
+        border: none;
+        cursor: pointer;
+      }
+    }
+    &__govHelpMenu {
+      list-style: none;
+      margin-top: 20px;
+      li {
+        background: #054d7b;
+        color: white;
+        padding: 7px;
+        margin-bottom: 8px;
+        border-radius: 3px;
+        font-size: 16px;
+        cursor: pointer;
+      }
+      li:hover{
+        background: #0056b3;
+      }
+    }
+}

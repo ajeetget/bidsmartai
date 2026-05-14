@@ -1,0 +1,153 @@
+.topStrip {
+    background: var(--primary);
+    color: var( --white);
+    font-size: var(--font13);
+    padding: 5px 0;
+    &__topFlex {
+        display: flex;
+        justify-content: space-between;
+    }
+    &__contact{
+        font-weight: 500;
+        display: flex;
+        align-items: center;
+        gap:7px;
+    }
+    &__date{
+       display: block;
+    }
+    @media (max-width: 540px) {
+        &__date{
+            display: none;
+        }
+    }
+}
+
+.navbar {
+  background: white;
+  border-bottom: 1px solid #ddd;
+  position: sticky;
+  top: 0;
+  z-index: 999;
+  &__navFlex {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 10px 0;
+  }
+
+  &__logo img {
+    width: 90px;
+  }
+
+  &__logo2 {
+    text-align: center;
+    img {
+      width: 70px;
+    }
+    p {
+      font-weight: 600;
+      color: #0088b7;
+    }
+  }
+  &__hamburger {
+    display: none;
+    font-size: 22px;
+    cursor: pointer;
+  }
+  &__menu {}
+  &__menuActive {
+    display: block !important;
+  }
+  &__list {
+    list-style: none;
+    display: flex;
+    gap: 20px;
+  }
+  &__item {
+    position: relative;
+    button,
+    a {
+      background: none;
+      border: none;
+      cursor: pointer;
+      font-size: 16px;
+      padding: 10px;
+      color: #333;
+      text-decoration: none;
+      display: flex;
+      align-items: center;
+      gap: 6px;
+      text-wrap: nowrap;
+    }
+    button{
+        display: flex;
+        align-items: center;
+        align-items: center;      
+    }
+    svg {
+    display: block;
+    width:9px;
+    height: 9px;
+    }
+  }
+  &__dropdown {
+    position: absolute;
+    top: 100%;
+    left: 0;
+    background: white;
+    border: 1px solid #ddd;
+    list-style: none;
+    min-width: 160px;
+    li a {
+      display: block;
+      padding: 10px;
+      color: #333;
+      &:hover {
+        background: #f2f2f2;
+      }
+    }
+  }
+ 
+  @media (max-width: 900px) {
+    &__logo img {
+        width: 60px;
+    }
+    &__logo2 {        
+        img {
+        width: 50px;
+        }    
+    }
+    &__hamburger {
+      display: block;
+    }
+
+    &__menu {
+      display: none;
+      position: absolute;
+      top: 85px;
+      left: 0;
+      width: 100%;
+      background: white;
+      padding: 0;
+      border-top: 1px solid #ddd;
+    }
+    &__list {
+      flex-direction: column;     
+      gap: 0px;
+    }
+    &__item {   
+        padding: 3px 25px;
+        border-bottom: 1px solid #ddd;        
+    }
+     &__item:last-child{          
+        border-bottom: 0;        
+    }
+    &__dropdown {
+      position: static;
+      border: none;
+      background: #f9f9f9;
+    }
+  }
+}
+

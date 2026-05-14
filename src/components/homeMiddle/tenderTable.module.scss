@@ -1,0 +1,21 @@
+
+ .tableScroll{
+    width: 100%;
+    overflow-x: auto;
+    overflow-y: hidden;
+    background: white;
+    border: 1px solid #ddd;
+    &__govTable {
+        width: 100%;
+        border-collapse: collapse;       
+      th, td {
+        border: 1px solid #ddd;
+        padding: 6px;
+        text-align: left;
+        font-size: 14px;
+      }
+      th {
+        background: #f0f0f0;
+      }
+    }
+}

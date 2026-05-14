@@ -1,0 +1,48 @@
+
+.govCenter {
+    max-width: 100%;
+    overflow-x: hidden;
+    &__govTitle {
+        background: #0056b3;
+        color: white;
+        padding: 6px 10px;
+        font-size: 16px;
+        border-radius:3px;  
+    }
+    &__govBox {
+      background: white;  
+      padding: 25px 10px 10px 10px;  
+    }
+    &__welcomeBox {
+       h1 {
+        font-size: 30px;
+        color: #054d7b;
+        text-align: center;
+      }
+       p {
+        font-size: 16px;
+        margin-top: 15px;
+        text-align: center;
+      }
+    }   
+    &__latestUpdate{ 
+      background: #F1F1F1;
+      padding: 10px 20px;
+      border-radius: 2px;
+      display: flex;
+      align-items: center;
+      justify-content:space-between;
+      p{
+        font-size: 16px;
+        font-weight: 400;  
+      }
+      button{
+        border: none;
+        outline: none;
+        cursor: pointer;
+        background: transparent;
+        padding: 4px 6px;
+        font-size: 16px;
+      }
+    }
+  }
